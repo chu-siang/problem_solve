@@ -1,8 +1,8 @@
 #include <iostream>
 #include <cmath>
 #include <algorithm>
-
-int main(){
+#define int long long
+signed main(){
     int cnt = 0;
     int n;
     std::cin >> n;
